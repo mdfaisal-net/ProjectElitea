@@ -1,0 +1,19 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856/CodeChunks.db
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856/CodeChunks.db-shm
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856/CodeChunks.db-wal
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856/SemanticSymbols.db
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856/SemanticSymbols.db-shm
+/.vs/ProjectElitea/CopilotIndices/17.14.1641.39856/SemanticSymbols.db-wal
+/.vs/ProjectElitea/v17
+/.vs/ProjectElitea/v17/.wsuo
+/.vs/ProjectElitea/v17/DocumentLayout.json
+/.vs/slnx.sqlite
+/.vs/slnx.sqlite-journal
+/.vs/VSWorkspaceState.json
+/.vs/ProjectElitea/copilot-chat/fc0c8536/sessions
+/.vs/ProjectElitea/FileContentIndex/8dd6fe80-2e11-4dbd-94d2-0ccd60252e93.vsidx
